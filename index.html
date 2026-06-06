@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="CAPYBARA WORLDS — A cinematic journey through 6 alien planets with the calmest animal in the universe." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta property="og:title" content="CAPYBARA WORLDS" />
+  <meta property="og:description" content="Six worlds. One capybara. Zero concern." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>CAPYBARA WORLDS</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,300;1,400&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+
+  <!-- CSS injected by main.js (Vite pattern) -->
+  <script type="module" crossorigin src="./assets/index-9O70W2ge.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-CrAr6FVB.js">
+  <link rel="modulepreload" crossorigin href="./assets/gsap-SFc2wnMY.js">
+  <link rel="modulepreload" crossorigin href="./assets/vendor-FPf2Rb35.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DjzgrUWz.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen" role="status" aria-label="Loading CAPYBARA WORLDS">
+    <div class="loader-inner">
+      <div class="loader-capy" aria-hidden="true">
+        <div class="capy-sprite"></div>
+        <div class="capy-legs">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+      <p class="loader-tagline">Preparing 6 worlds for one very calm animal.</p>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <span class="loader-counter" id="loader-counter" aria-live="polite">0%</span>
+    </div>
+  </div>
+
+  <!-- WebGL Canvas -->
+  <canvas
+    id="webgl"
+    role="img"
+    aria-label="3D planet environment — Chapter 1: Origin World"
+    tabindex="-1"
+  ></canvas>
+
+  <!-- CSS Fallback Layer (Tier LOW) -->
+  <div id="css-bg" aria-hidden="true"></div>
+
+  <!-- Main Scroll Body -->
+  <main id="scroll-body" aria-label="Capybara Worlds — scroll to explore 6 planets">
+
+    <section class="chapter-section" id="ch-1" data-chapter="0" data-name="ORIGIN" aria-label="Chapter 1: Origin World">
+      <div class="chapter-sticky">
+        <div class="chapter-content" data-reveal>
+          <span class="chapter-label" aria-hidden="true">[ 01 ORIGIN ]</span>
+          <h1 class="chapter-headline">THEY SAID HE WAS TOO CALM FOR THIS UNIVERSE.</h1>
+          <p class="chapter-caption">Earth-Adjacent Wetlands. Dusk eternal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-section" id="ch-2" data-chapter="1" data-name="THE RED CONTINENT" aria-label="Chapter 2: The Red Continent">
+      <div class="chapter-sticky">
+        <div class="chapter-content" data-reveal>
+          <span class="chapter-label" aria-hidden="true">[ 02 THE RED CONTINENT ]</span>
+          <h1 class="chapter-headline">EVEN THE STORMS BOWED.</h1>
+          <p class="chapter-caption">Ferrous Desert Planet. Wind at 300 knots.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-section" id="ch-3" data-chapter="2" data-name="THE VOID OCEAN" aria-label="Chapter 3: The Void Ocean">
+      <div class="chapter-sticky">
+        <div class="chapter-content" data-reveal>
+          <span class="chapter-label" aria-hidden="true">[ 03 THE VOID OCEAN ]</span>
+          <h1 class="chapter-headline">THE OCEAN HAD NEVER MET ANYTHING SO UNAFRAID.</h1>
+          <p class="chapter-caption">Gas Giant Moon. Liquid methane sea.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-section" id="ch-4" data-chapter="3" data-name="CRYSTAL HOLLOW" aria-label="Chapter 4: Crystal Hollow">
+      <div class="chapter-sticky">
+        <div class="chapter-content" data-reveal>
+          <span class="chapter-label" aria-hidden="true">[ 04 CRYSTAL HOLLOW ]</span>
+          <h1 class="chapter-headline">WORTH BILLIONS. HE SNIFFED IT AND MOVED ON.</h1>
+          <p class="chapter-caption">Geode World. Cathedral of living light.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-section" id="ch-5" data-chapter="4" data-name="THE BURNING RING" aria-label="Chapter 5: The Burning Ring">
+      <div class="chapter-sticky">
+        <div class="chapter-content" data-reveal>
+          <span class="chapter-label" aria-hidden="true">[ 05 THE BURNING RING ]</span>
+          <h1 class="chapter-headline">HE HAD SEEN FIRE BEFORE. IT DIDN'T INTEREST HIM EITHER.</h1>
+          <p class="chapter-caption">Volcanic Torus Planet. Magma rivers below.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-section" id="ch-6" data-chapter="5" data-name="THE LAST WORLD" aria-label="Chapter 6: The Last World">
+      <div class="chapter-sticky">
+        <div class="chapter-content" data-reveal>
+          <span class="chapter-label" aria-hidden="true">[ 06 THE LAST WORLD ]</span>
+          <h1 class="chapter-headline">HE HAD SEEN SIX WORLDS END. HE WOULD FIND SEVEN MORE.</h1>
+          <p class="chapter-caption">Pure White Cosmic Void. Edge of everything.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outro -->
+    <section id="outro" aria-label="End card">
+      <div class="outro-inner">
+        <p class="outro-line">CAPYBARA WORLDS</p>
+        <p class="outro-sub">A JOURNEY THROUGH EVERYTHING THAT DIDN'T BOTHER HIM.</p>
+        <button class="restart-btn" id="restart-btn" aria-label="Restart the experience">
+          [ RESTART JOURNEY ]
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Fixed Navigation -->
+  <nav id="chapter-nav" aria-label="Chapter navigation">
+    <!-- Desktop sidebar injected by Navigation.js -->
+    <div id="nav-sidebar" aria-hidden="true"></div>
+    <!-- Mobile dot nav injected by Navigation.js -->
+    <div id="nav-dots" role="tablist" aria-label="Jump to chapter"></div>
+  </nav>
+
+  <!-- Controls -->
+  <div id="controls" aria-label="Experience controls">
+    <button id="mute-btn" class="ctrl-btn" aria-label="Enable audio" aria-pressed="false">
+      <span class="ctrl-icon" aria-hidden="true">◎</span>
+      <span class="ctrl-label">SOUND</span>
+    </button>
+  </div>
+
+  <!-- Scroll Prompt -->
+  <div id="scroll-prompt" aria-hidden="true">
+    <span class="prompt-desktop">↓ SCROLL TO TRAVEL</span>
+    <span class="prompt-mobile">↑ SWIPE TO TRAVEL</span>
+  </div>
+
+  <!-- Audio Toast -->
+  <div id="audio-prompt" role="status" aria-live="polite" aria-hidden="true">
+    <span>♪ TAP TO ENABLE SOUND</span>
+  </div>
+
+  <!-- Orientation Nudge -->
+  <div id="orientation-nudge" aria-hidden="true">
+    <div class="nudge-inner">
+      <div class="nudge-icon"></div>
+      <p>Rotate to portrait for the full experience</p>
+      <button id="nudge-dismiss">Got it</button>
+    </div>
+  </div>
+
+  <!-- Aria live region for chapter announcements -->
+  <div id="aria-live" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+
+</body>
+</html>
